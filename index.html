@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Aircon | AC Installation & Service</title>
+    <meta name="description"
+        content="Professional AC installation, repair, and maintenance services by Krishna Aircon. Reliable cooling solutions.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Krishna <span class="logo-highlight">Aircon</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1 class="hero-title">Expert Cooling <br> Solutions</h1>
+            <p class="hero-subtitle">Professional AC installation, rapid repairs, and regular maintenance by Krishna
+                Aircon to keep you comfortable all year round.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book Service</a>
+                <a href="#services" class="btn btn-secondary">Our Services</a>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+        <div class="hero-image-bg"
+            style="position: absolute; right: 0; top: 0; width: 50%; height: 100%; z-index: 0; opacity: 0.1; background-image: url('images/service-tech.jpg'); background-size: cover; background-position: center; border-radius: 50% 0 0 50%;">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-desc">Comprehensive air conditioning solutions tailored to your needs.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-image"
+                        style="height: 200px; overflow: hidden; border-radius: 8px; margin-bottom: 1.5rem;">
+                        <img src="images/ac installation.jpg" alt="AC Installation"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>AC Installation</h3>
+                    <p>Professional installation of split, window, and central AC systems ensuring optimal efficiency.
+                    </p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-image"
+                        style="height: 200px; overflow: hidden; border-radius: 8px; margin-bottom: 1.5rem;">
+                        <img src="images/repair-outdoor.jpg" alt="AC Repair"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Repair & Fixes</h3>
+                    <p>Quick troubleshooting and repairs for all major brands. We fix cooling issues, leaks, and noises.
+                    </p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-image"
+                        style="height: 200px; overflow: hidden; border-radius: 8px; margin-bottom: 1.5rem;">
+                        <img src="images/cleaning-indoor.jpg" alt="AC Maintenance"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Maintenance</h3>
+                    <p>Regular servicing to extend your unit's lifespan and improve energy efficiency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="section-title">Why Choose Krishna Aircon?</h2>
+                <p>With over 10 years of experience, we are dedicated to providing top-notch cooling solutions. Our
+                    certified technicians ensure your comfort is never compromised.</p>
+                <ul class="feature-list">
+                    <li>Certified Professionals</li>
+                    <li>24/7 Emergency Support</li>
+                    <li>Transparent Pricing</li>
+                    <li>Satisfaction Guaranteed</li>
+                </ul>
+            </div>
+            <div class="about-visual">
+                <div class="visual-box" style="background: none; box-shadow: none;">
+                    <img src="images/mascot.jpg" alt="Krishna Aircon Mascot"
+                        style="width: 100%; height: 100%; object-fit: contain; border-radius: 12px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-desc">Schedule a service or ask for a quote today.</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" required placeholder="Your Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Type</label>
+                        <select id="service">
+                            <option value="installation">New Installation</option>
+                            <option value="repair">Repair</option>
+                            <option value="maintenance">Maintenance/Service</option>
+                            <option value="inquiry">General Inquiry</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+                    <p class="form-message" id="formMessage"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Krishna <span class="logo-highlight">Aircon</span></h3>
+                    <p>Your trusted partner for all AC needs.</p>
+                </div>
+                <div class="footer-info">
+                    <p><strong>Phone:</strong> +91 9042353441,+91 97899820668</p>
+                    <p><strong>Email:</strong> krishnaaircon3441@gmail.com</p>
+                    <p>No.46 Srinivasan Nagar, Main Road Ayappakam -77</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Krishna Aircon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
